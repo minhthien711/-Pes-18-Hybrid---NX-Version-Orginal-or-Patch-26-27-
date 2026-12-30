@@ -59,8 +59,8 @@ Choose one of the following mirrors to download the installation package:
 | --- | --- |
 | Link 1 — Google Drive | [Download from Google Drive](https://shrinkme.click/pC70) |
 | Link 2 — Mega | [Download from Mega](https://shrinkme.click/p2ik50bG) |
-| Link 3 — Akira | [Download from Mega](https://shrinkme.click/5nvHX6JR) |
-| Link 4 — Gofire | [Download from Mega](https://shrinkme.click/0jMqE) |
+| Link 3 — Akira | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
+| Link 4 — Gofire | [Download from Gofire](https://shrinkme.click/0jMqE) |
 
 > **Distribution notice:** This project is built on top of [JohnJames29/PES18-NX](https://github.com/JohnJames29/PES18-NX). Please make sure you own a legal copy of Pro Evolution Soccer 2018 for Xbox 360 and follow all upstream license and distribution guidelines.
 
