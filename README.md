@@ -29,7 +29,7 @@ PES 18 Hybrid - NX integrates an interactive **3-Tab Launcher (`HOME` · `SETTIN
 ### ⚙️ Built-in `SETTING` Tab (Language & Turf Switcher)
 Use **`L` / `R`** in the launcher to switch to the **`SETTING`** tab and customize **MOD 26-27** before launching (settings are saved automatically for future launches):
 - **Language:** Switch between **Vietnamese (VN)** (Vietnamese UI & Commentary) and **English (UK)** (Original English UI & Commentary).
-- **Turf Option:** Switch between **Turf Mod FC26** (`ONFIRE06.cpk`) and **Turf Original** (classic PES 2018 grass from `dt30_x36.cpk`).
+- **Turf Option:** Switch between **Turf Mod FC26** and **Turf Original** (classic PES 2018 grass).
 
 <p align="center">
   <img src="./Setting.jpg" alt="PES 18 Hybrid - Settings Tab (Language and Turf)" width="100%">
@@ -139,7 +139,7 @@ Keep `pes18.nro`, `pes18.toml`, `deko3d_glsl.bin`, and `game_root/` in the same 
 | --- | --- |
 | Game crashes immediately on launch | Make sure you launch via **Title Override mode** (hold `R` on a game), not Album (Applet Mode). |
 | Cannot open in-game settings | Press and hold **`-` (Minus)** together with **`R3` (Right Stick Click)**. |
-| Language or Turf did not change | Open the **`SETTING`** tab (`L`/`R`), toggle your option, and verify `37/38/39-Pes18VN.cpk`, `ONFIRE06.cpk`, and `TURF-ORIG.cpk` are present in `renut/B13EBABEBABEBABE/4A3007D3/00000001/`. |
+| Language or Turf did not change | Open the **`SETTING`** tab (`L`/`R`)  |
 | Forwarder does not boot | Verify the exact path `sdmc:/switch/pes18-nx/pes18.nro` and recreate the Forwarder in Sphaira. |
 
 ---
