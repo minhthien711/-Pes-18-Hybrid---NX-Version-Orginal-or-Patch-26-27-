@@ -58,10 +58,10 @@ Choose one of the following mirrors to download the **Full Package (v2 — alrea
 
 | Mirror | Download |
 | --- | --- |
-| Link 1 — Google Drive (Full v1) | [Download from Google Drive](https://shrinkme.click/pC70) |
-| Link 2 — Mega (Full v1) | [Download from Mega](https://shrinkme.click/p2ik50bG) |
-| Link 3 — Akira (Full v1) | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
-| Link 4 — Gofire (Full v1) | [Download from Gofire](https://shrinkme.click/0jMqE) |
+| Link 1 — Google Drive (v2 Full Version) | [Download from Google Drive](https://shrinkme.click/pC70) |
+| Link 2 — Akira (v2 Full Version) | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
+| Link 3 — Gofire (Full v1) | [Download from Gofire](https://shrinkme.click/0jMqE) |
+| Link 4 — Mega (Full v1) | [Download from Mega](https://shrinkme.click/p2ik50bG) |
 | **Update v2 Only (for v1 users)** | **[Download Update v2 (`pes18.nro`)](https://shrinkme.click/uf8v)** |
 
 > **Note:** New users who download any of the **Full v2** links above already have Update v2 included. The **Update v2 Only** link is strictly for existing **v1 users** who want to update without re-downloading the full game.
