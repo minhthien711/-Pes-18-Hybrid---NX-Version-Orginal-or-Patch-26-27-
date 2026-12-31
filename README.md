@@ -17,7 +17,7 @@ PES 18 Hybrid - NX is an unofficial customization and packaging project based on
 
 ## 🔀 Hybrid Edition — 2 Modes in One Single NRO
 
-PES 18 Hybrid - NX integrates an interactive **3-Tab Launcher (`HOME` · `SETTING` · `ACTIVE`)** directly inside a single `pes18.nro`, allowing you to switch freely between two completely isolated editions with separate saves and data:
+PES 18 Hybrid - NX integrates an interactive **4-Tab Launcher (`HOME` · `SETTING` · `ACTIVE` · `CONTACT`)** directly inside a single `pes18.nro`, allowing you to switch freely between two completely isolated editions with separate saves and data:
 
 1. **PES 18 ORIGINAL** — Clean, unmodified Pro Evolution Soccer 2018 base experience.
 2. **PES18 MOD 26-27** — Updated 2026–2027 season patch with updated squads, kits, transfers, faces, stadiums, and optional Vietnamese / English localization & FC26 / Original turf selection.
@@ -26,11 +26,12 @@ PES 18 Hybrid - NX integrates an interactive **3-Tab Launcher (`HOME` · `SETTIN
   <img src="./Select%20Mode.jpg" alt="PES 18 Hybrid - Select Mode (Original or MOD 26-27)" width="100%">
 </p>
 
-### ⚙️ Built-in `SETTING` Tab (Language, Turf & Crowd Switcher)
+### ⚙️ Built-in `SETTING` Tab (Language, Turf, Crowd & Cheat Money ML)
 Use **`L` / `R`** in the launcher to switch to the **`SETTING`** tab and customize your setup before launching (settings are saved automatically for future launches):
 - **Language:** Switch between **Vietnamese (VN)** (Vietnamese UI & Commentary) and **English (UK)** (Original English UI & Commentary).
 - **Turf Option:** Switch between **Turf Mod FC26** and **Turf Original** (classic PES 2018 grass).
 - **Crowd:** Switch between **Crowd Disable** (Best 60 FPS — hides stadium crowd via No Crowd V5 & `NO-CROWD-NX.cpk`) and **Crowd Enable** (shows full stadium crowd).
+- **Cheat Money ML (v3):** Switch between **OFF** (normal budget) and **ON (800M)** to automatically boost Master League Transfer & Salary Budget.
 
 <p align="center">
   <img src="./Setting.jpg" alt="PES 18 Hybrid - Settings Tab (Language, Turf and Crowd)" width="100%">
@@ -58,15 +59,40 @@ Choose one of the following mirrors to download the **Full Package (v2 — alrea
 
 | Mirror | Download |
 | --- | --- |
-| Link 1 — Google Drive (Full v2) | [Download from Google Drive](https://shrinkme.click/pC70) |
-| Link 2 — Mega (Full v2) | [Download from Mega](https://shrinkme.click/p2ik50bG) |
-| Link 3 — Akira (Full v2) | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
-| Link 4 — Gofire (Full v2) | [Download from Gofire](https://shrinkme.click/0jMqE) |
+| Link 1 — Google Drive (v2 Full Version) | [Download from Google Drive](https://shrinkme.click/pC70) |
+| Link 2 — Akira (v2 Full Version) | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
+| Link 3 — Gofire (v2 Full Version) | [Download from Gofire](https://shrinkme.click/0jMqE) |
+| Link 4 — Mega (Full v1) | [Download from Mega](https://shrinkme.click/p2ik50bG) |
 | **Update v2 Only (for v1 users)** | **[Download Update v2 (`pes18.nro`)](https://shrinkme.click/uf8v)** |
+| **Update v3 — Cheat Money ML (`pes18.nro`)** | **[Download Update v3 (`pes18.nro`)](https://shrinkme.click/mjvY2h)** |
 
-> **Note:** New users who download any of the **Full v2** links above already have Update v2 included. The **Update v2 Only** link is strictly for existing **v1 users** who want to update without re-downloading the full game.
+> **Note:** New users who download any of the **Full v2** links above already have Update v2 included. To add the **Cheat Money ML + Contact QR Tab** from **v3**, simply download **Update v3** and overwrite `pes18.nro` in `sdmc:/switch/pes18-nx/`.
 
 > **Distribution notice:** This project is built on top of [JohnJames29/PES18-NX](https://github.com/JohnJames29/PES18-NX). Please make sure you own a legal copy of Pro Evolution Soccer 2018 for Xbox 360 and follow all upstream license and distribution guidelines.
+
+---
+
+## 🆕 Update v3 — Cheat Money ML & Contact Tab (`pes18.nro`)
+
+- **Download Update v3 (`pes18.nro` — Cheat Money ML + all v2 features):** [https://shrinkme.click/mjvY2h](https://shrinkme.click/mjvY2h)
+
+<p align="center">
+  <img src="./v3.png" alt="PES 18 Hybrid - NX Update v3 Setting Tab (Cheat Money ML)" width="100%">
+</p>
+
+### What's New in v3
+- **Added `CHEAT MONEY ML: OFF / ON` in the `SETTING` tab:** Automatically boosts Master League Transfer Budget & Salary Budget (**800M USD `$`** / **~560M GBP `£`** depending on your in-game currency) for both **PES 18 Original** and **MOD 26-27**.
+- **Added `CONTACT` tab (4th Tab):** Quick-access author info and a scannable **GitHub QR Code** linking directly to this repository for future updates and setup guides.
+- **Includes all v2 improvements:** `CROWD: Disable / Enable`, disabled runtime logs (`log_file_writer = false`, `log_level = "off"`), and 60 FPS PGO + LTO optimization.
+
+### How to Install & Use v3 (Cheat Money ML)
+1. Download **Update v3** from [https://shrinkme.click/mjvY2h](https://shrinkme.click/mjvY2h).
+2. Copy and overwrite **`pes18.nro`** into `sdmc:/switch/pes18-nx/pes18.nro` (keep all saves, `game_root/`, `renut/`, and your existing 4-Core / 39-bit Forwarder).
+3. Launch **PES 2018**, press **`R`** to open the **`SETTING`** tab, highlight **`CHEAT MONEY ML`**, and switch it to **`ON (800M)`**.
+4. Start **PES 18 Original** or **PES18 MOD 26-27**, create a new **Master League** (or use an existing ML save), and **Save** it in-game.
+5. Exit and **relaunch the game** (while **`CHEAT MONEY: ON`** is enabled), then load your Master League save — your Transfer Budget & Salary Budget will automatically be boosted!
+
+> **Save Safety Note:** When set to `OFF`, no save files are ever touched. When `ON`, only Master League budget bytes in `ML000000xx/data.bin` are updated; your `EDIT00000000` roster and all other saves remain completely untouched.
 
 ---
 
@@ -161,7 +187,7 @@ Keep `pes18.nro`, `pes18.toml`, `deko3d_glsl.bin`, and `game_root/` in the same 
 1. Launch the installed **PES 2018** icon directly from the Nintendo Switch HOME Menu.
 2. In the Hybrid Launcher:
    - Press **`←` / `→`** to choose **PES 18 ORIGINAL** or **PES18 MOD 26-27**, then press **`A`** to play.
-   - Press **`L` / `R`** to switch between **`HOME`**, **`SETTING`** (Language, Turf & Crowd), and **`ACTIVE`** tabs.
+   - Press **`L` / `R`** to switch between **`HOME`**, **`SETTING`** (Language, Turf, Crowd & Cheat Money ML), **`ACTIVE`**, and **`CONTACT`** tabs.
    - In-game, press **`-` (Minus) + `R3` (Right Stick Click)** to open the live **Graphics & Controller Settings Menu**.
 
 ---
