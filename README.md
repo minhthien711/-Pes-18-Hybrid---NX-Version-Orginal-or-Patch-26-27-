@@ -95,7 +95,11 @@ Choose one of the following mirrors to download the **Full Package (v2 — alrea
 5. Launch **PES 2018** from your existing 4-Core / 39-bit HOME Menu Forwarder (no need to recreate the Forwarder).
 
 ### ⚡ Performance Tip (Smoother 60 FPS with `CROWD ENABLE`)
-> **Tip:** If you enable **`CROWD ENABLE`** and want even smoother performance, press **`-` (Minus) + `R3` (Right Stick Click)** in-game and switch **Handheld AA** from **`SMAA`** to **`FXAA`** or **`Off`** to maintain a rock-solid **60 FPS**!
+> **Tip:** If you enable **`CROWD ENABLE`** and want even smoother performance, press **`-` (Minus) + `R3` (Right Stick Click)** in-game and adjust:
+> - **MSAA:** change from **`2x`** to **`Off` (`1x`)** *(biggest GPU boost for maintaining 60 FPS)*
+> - **Handheld AA:** change from **`SMAA`** to **`FXAA`** or **`Off`**
+>
+> These two changes keep gameplay at a rock-solid **60 FPS** even with full stadium crowds enabled!
 
 ---
 
@@ -169,7 +173,7 @@ Keep `pes18.nro`, `pes18.toml`, `deko3d_glsl.bin`, and `game_root/` in the same 
 | Game crashes on startup or fails to boot | You **must** launch through a Sphaira Forwarder with **CPU Cores = 4 (Advanced)** and **Address Space = 39-bit** (not Album or default 3-core / 36-bit settings). |
 | Cannot open in-game settings | Press and hold **`-` (Minus)** together with **`R3` (Right Stick Click)**. |
 | Language, Turf or Crowd did not change | Open the **`SETTING`** tab (`L`/`R`) and toggle your desired option. |
-| FPS drops when `CROWD ENABLE` is on | Press **`-` + `R3`** in-game and change **Handheld AA** from `SMAA` to `FXAA` or `Off`. |
+| FPS drops when `CROWD ENABLE` is on | Press **`-` + `R3`** in-game and change **MSAA** from `2x` to `Off` (`1x`), and **Handheld AA** from `SMAA` to `FXAA` or `Off`. |
 | Forwarder does not boot | Verify the exact path `sdmc:/switch/pes18-nx/pes18.nro`, ensure **4 (Advanced)** + **39-bit** are selected, and recreate the Forwarder in [Sphaira](https://github.com/ITotalJustice/sphaira). |
 
 ---
