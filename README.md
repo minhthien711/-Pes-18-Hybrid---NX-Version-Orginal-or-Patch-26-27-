@@ -62,9 +62,7 @@ Choose one of the following mirrors to download the **Full Package (v2 — alrea
 | Link 1 — Google Drive (v2 Full Version) | [Download from Google Drive](https://shrinkme.click/pC70) |
 | Link 2 — Akira (v2 Full Version) | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
 | Link 3 — Gofire (v2 Full Version) | [Download from Gofire](https://shrinkme.click/0jMqE) |
-| Link 4 — Mega (Full v1) | [Download from Mega](https://shrinkme.click/p2ik50bG) |
-| **Update v2 Only (for v1 users)** | **[Download Update v2 (`pes18.nro`)](https://shrinkme.click/uf8v)** |
-| **Update v3 — Cheat Money ML (`pes18.nro`)** | **[Download Update v3 (`pes18.nro`)](https://shrinkme.click/mjvY2h)** |
+| **Update v3 — Cheat Money ML +Fix Gamepad 4 Person (`pes18.nro`)** | **[Download Update v3 (`pes18.nro`)](https://shrinkme.click/mjvY2h)** |
 
 > **Note:** New users who download any of the **Full v2** links above already have Update v2 included. To add the **Cheat Money ML + Contact QR Tab** from **v3**, simply download **Update v3** and overwrite `pes18.nro` in `sdmc:/switch/pes18-nx/`.
 
@@ -190,6 +188,15 @@ Keep `pes18.nro`, `pes18.toml`, `deko3d_glsl.bin`, and `game_root/` in the same 
    - Press **`L` / `R`** to switch between **`HOME`**, **`SETTING`** (Language, Turf, Crowd & Cheat Money ML), **`ACTIVE`**, and **`CONTACT`** tabs.
    - In-game, press **`-` (Minus) + `R3` (Right Stick Click)** to open the live **Graphics & Controller Settings Menu**.
 
+### 🎮 Joy-Con & External Controller Tips (Switching Without Closing the Game)
+
+- **Keep 26-27 Transfers When Using External Controllers / 2-Player Mode:** Make sure `xam_all_users_signed_in = true` is set in `sdmc:/switch/pes18-nx/pes18.toml` so all controllers share the main profile and `EDIT00000000` roster (no Guest profile conflicts).
+- **Switching from an External Controller back to Attached Joy-Cons (Handheld Mode) without closing the game:**
+  - **Fastest method (Switch / OLED / Switch Lite):** Briefly press the **Power button** to enter **Sleep Mode** for 1 second, then wake the console up. The Switch will disconnect the wireless controller and immediately return **Player 1** control to your attached Joy-Cons while keeping the game running.
+  - **Alternative:** Press the small **Sync** button on the top of the external controller to disconnect it, or slide one Joy-Con slightly off and back onto the rail (Switch / OLED).
+  - **Detached Joy-Cons:** Press **HOME** (do not close the game) → **Controllers → Change Grip/Order** → press **`L + R`** on the Joy-Cons to assign them to **Player 1**, then return to the game.
+- **Save Reminder:** Before closing the game from the Switch HOME Menu, always save manually in Master League via **System → Save** (or enable **Auto-Save = ON** in **System Settings**).
+
 ---
 
 ## 🔧 Troubleshooting
@@ -200,6 +207,8 @@ Keep `pes18.nro`, `pes18.toml`, `deko3d_glsl.bin`, and `game_root/` in the same 
 | Cannot open in-game settings | Press and hold **`-` (Minus)** together with **`R3` (Right Stick Click)**. |
 | Language, Turf or Crowd did not change | Open the **`SETTING`** tab (`L`/`R`) and toggle your desired option. |
 | FPS drops when `CROWD ENABLE` is on | Press **`-` + `R3`** in-game and change **MSAA** from `2x` to `Off` (`1x`), and **Handheld AA** from `SMAA` to `FXAA` or `Off`. |
+| Attached Joy-Cons not responding after using an external controller | Press the **Power button** (Sleep Mode) for 1 second and wake the Switch up (or press the Sync button on the external controller) — no need to close the game! |
+| Squads revert to default when using an external controller / 2P | Add `xam_all_users_signed_in = true` to `pes18.toml`, and turn **Live Update = OFF** (`R3`) on the Exhibition Team Select screen. |
 | Forwarder does not boot | Verify the exact path `sdmc:/switch/pes18-nx/pes18.nro`, ensure **4 (Advanced)** + **39-bit** are selected, and recreate the Forwarder in [Sphaira](https://github.com/ITotalJustice/sphaira). |
 
 ---
