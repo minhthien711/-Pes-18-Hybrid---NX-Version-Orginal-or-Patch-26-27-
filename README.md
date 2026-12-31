@@ -60,7 +60,7 @@ Choose one of the following mirrors to download the **Full Package (v2 — alrea
 | --- | --- |
 | Link 1 — Google Drive (v2 Full Version) | [Download from Google Drive](https://shrinkme.click/pC70) |
 | Link 2 — Akira (v2 Full Version) | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
-| Link 3 — Gofire (Full v1) | [Download from Gofire](https://shrinkme.click/0jMqE) |
+| Link 3 — Gofire (v2 Full Version) | [Download from Gofire](https://shrinkme.click/0jMqE) |
 | Link 4 — Mega (Full v1) | [Download from Mega](https://shrinkme.click/p2ik50bG) |
 | **Update v2 Only (for v1 users)** | **[Download Update v2 (`pes18.nro`)](https://shrinkme.click/uf8v)** |
 
