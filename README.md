@@ -62,7 +62,7 @@ Choose one of the following mirrors to download the **Full Package (v2 — alrea
 | Link 1 — Google Drive (v2 Full Version) | [Download from Google Drive](https://shrinkme.click/pC70) |
 | Link 2 — Akira (v2 Full Version) | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
 | Link 3 — Gofire (v2 Full Version) | [Download from Gofire](https://shrinkme.click/0jMqE) |
-| **Update v3 — Cheat Money ML +Fix Gamepad 4 Person (`pes18.nro`)** | **[Download Update v3 (`pes18.nro`)](https://www.mediafire.com/file/j9scf1qk0c6gdhq/pes18_V3_Cheat_Money_FixGamePad.rar/file)** |
+| **Update v3 — Cheat Money ML +Fix Gamepad 4 Person (`pes18.nro`)** | **[Download Update v3 (`pes18.nro`)](https://shrinkme.click/mjvY2h)** |
 
 > **Note:** New users who download any of the **Full v2** links above already have Update v2 included. To add the **Cheat Money ML + Contact QR Tab** from **v3**, simply download **Update v3** and overwrite `pes18.nro` in `sdmc:/switch/pes18-nx/`.
 
