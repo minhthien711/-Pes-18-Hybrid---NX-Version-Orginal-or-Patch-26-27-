@@ -26,13 +26,14 @@ PES 18 Hybrid - NX integrates an interactive **3-Tab Launcher (`HOME` · `SETTIN
   <img src="./Select%20Mode.jpg" alt="PES 18 Hybrid - Select Mode (Original or MOD 26-27)" width="100%">
 </p>
 
-### ⚙️ Built-in `SETTING` Tab (Language & Turf Switcher)
-Use **`L` / `R`** in the launcher to switch to the **`SETTING`** tab and customize **MOD 26-27** before launching (settings are saved automatically for future launches):
+### ⚙️ Built-in `SETTING` Tab (Language, Turf & Crowd Switcher)
+Use **`L` / `R`** in the launcher to switch to the **`SETTING`** tab and customize your setup before launching (settings are saved automatically for future launches):
 - **Language:** Switch between **Vietnamese (VN)** (Vietnamese UI & Commentary) and **English (UK)** (Original English UI & Commentary).
-- **Turf Option:** Switch between **Turf Mod FC26** (`ONFIRE06.cpk`) and **Turf Original** (classic PES 2018 grass from `dt30_x36.cpk`).
+- **Turf Option:** Switch between **Turf Mod FC26** and **Turf Original** (classic PES 2018 grass).
+- **Crowd:** Switch between **Crowd Disable** (Best 60 FPS — hides stadium crowd via No Crowd V5 & `NO-CROWD-NX.cpk`) and **Crowd Enable** (shows full stadium crowd).
 
 <p align="center">
-  <img src="./Setting.jpg" alt="PES 18 Hybrid - Settings Tab (Language and Turf)" width="100%">
+  <img src="./Setting.jpg" alt="PES 18 Hybrid - Settings Tab (Language, Turf and Crowd)" width="100%">
 </p>
 
 ---
@@ -59,8 +60,39 @@ Choose one of the following mirrors to download the installation package:
 | --- | --- |
 | Link 1 — Google Drive | [Download from Google Drive](https://shrinkme.click/pC70) |
 | Link 2 — Mega | [Download from Mega](https://shrinkme.click/p2ik50bG) |
+| Link 3 — Akira | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
+| Link 4 — Gofire | [Download from Gofire](https://shrinkme.click/0jMqE) |
+| **Update v2 (`pes18.nro`)** | **[Download Update v2](https://shrinkme.click/uf8v)** |
 
 > **Distribution notice:** This project is built on top of [JohnJames29/PES18-NX](https://github.com/JohnJames29/PES18-NX). Please make sure you own a legal copy of Pro Evolution Soccer 2018 for Xbox 360 and follow all upstream license and distribution guidelines.
+
+---
+
+## 🆕 Update v2 — Changelog & How to Update (`pes18.nro`)
+
+- **Download Update v2:** [https://shrinkme.click/uf8v](https://shrinkme.click/uf8v)
+
+<p align="center">
+  <img src="./update.PNG" alt="PES 18 Hybrid - NX Update v2" width="100%">
+</p>
+
+### What's New in v2
+- **Added `CROWD: Disable / Enable` option in the `SETTING` tab:** Easily toggle stadium crowds on or off directly from the launcher (**Crowd Disable** for maximum 60 FPS stability, or **Crowd Enable** to show full stadium crowds).
+- **Disabled runtime log file generation (`log_file_writer = false`, `log_level = "off"`):** Stops continuous `deko3d.log` and `renut_*.log` SD card writes during matches for smoother, stutter-free gameplay.
+
+### How to Update from v1 to v2 (Keep All Saves & Game Data)
+1. Download **Update v2** from the link above ([Download Update v2](https://shrinkme.click/uf8v)).
+2. Copy and overwrite **`pes18.nro`** into `sdmc:/switch/pes18-nx/pes18.nro` on your Nintendo Switch microSD card.
+3. Open `sdmc:/switch/pes18-nx/pes18.toml` and make sure these two lines are set to disable runtime logs:
+   ```toml
+   log_file_writer = false
+   log_level = "off"
+   ```
+4. **Do NOT delete** `game_root/`, `renut/`, `renut-original/`, `deko3d_glsl.bin`, or your existing save files.
+5. Launch **PES 2018** from your existing 4-Core / 39-bit HOME Menu Forwarder (no need to recreate the Forwarder).
+
+### ⚡ Performance Tip (Smoother 60 FPS with `CROWD ENABLE`)
+> **Tip:** If you enable **`CROWD ENABLE`** and want even smoother performance, press **`-` (Minus) + `R3` (Right Stick Click)** in-game and switch **Handheld AA** from **`SMAA`** to **`FXAA`** or **`Off`** to maintain a rock-solid **60 FPS**!
 
 ---
 
@@ -69,7 +101,7 @@ Choose one of the following mirrors to download the installation package:
 - A Nintendo Switch running Atmosphère custom firmware.
 - A microSD card with sufficient free space.
 - Your own legally obtained copy of Pro Evolution Soccer 2018 for Xbox 360.
-- HBMenu in **Title Override mode**, or [Sphaira](https://github.com/NaGaa95/sphaira) to create a HOME Menu Forwarder (optional).
+- **[Sphaira](https://github.com/ITotalJustice/sphaira)** (required to install a **4-Core / 39-bit** HOME Menu Forwarder).
 
 ---
 
@@ -99,37 +131,31 @@ Keep `pes18.nro`, `pes18.toml`, `deko3d_glsl.bin`, and `game_root/` in the same 
 
 ---
 
-## 🎮 How to Play
+## 🎮 How to Play (Required: 4-Core & 39-bit Forwarder)
 
-### Method 1 — Launch from HBMenu (Recommended)
+> **Important:** PES 18 Hybrid - NX **requires** a HOME Menu Forwarder configured with **4 CPU cores** and a **39-bit address space**. Launching from Album (Applet Mode) or standard 3-core / 36-bit defaults will fail or crash.
 
-1. Return to the Nintendo Switch HOME Menu.
-2. Press and hold the physical **`R`** button while launching any installed game.
-3. Keep holding **`R`** until HBMenu opens in **Title Override mode**.
-4. Select **PES 2018** (`sdmc:/switch/pes18-nx/pes18.nro`) and press **`A`**.
-5. In the Hybrid Launcher:
+### Step 1 — Create the Forwarder with Sphaira (Required)
+
+1. Install or update **[Sphaira](https://github.com/ITotalJustice/sphaira/releases)**.
+2. Open Sphaira in Title Override mode (hold **`R`** while launching any installed game).
+3. Select **PES 2018** (`sdmc:/switch/pes18-nx/pes18.nro`), open its options menu, and choose **Install Forwarder**.
+4. **Before installing**, change these two required options (Sphaira's defaults are `3` cores and `36-bit`):
+
+   | Option | Set to | Sphaira's default |
+   | --- | --- | --- |
+   | **CPU Cores** | **4 (Advanced)** | 3 |
+   | **Address Space** | **39-bit** | 36-bit |
+
+5. Confirm the installation and return to the Nintendo Switch HOME Menu.
+
+### Step 2 — Launch & Controls
+
+1. Launch the installed **PES 2018** icon directly from the Nintendo Switch HOME Menu.
+2. In the Hybrid Launcher:
    - Press **`←` / `→`** to choose **PES 18 ORIGINAL** or **PES18 MOD 26-27**, then press **`A`** to play.
-   - Press **`L` / `R`** to switch between **`HOME`**, **`SETTING`** (Language & Turf), and **`ACTIVE`** tabs.
+   - Press **`L` / `R`** to switch between **`HOME`**, **`SETTING`** (Language, Turf & Crowd), and **`ACTIVE`** tabs.
    - In-game, press **`-` (Minus) + `R3` (Right Stick Click)** to open the live **Graphics & Controller Settings Menu**.
-
-> **Important:** Do **not** launch via the Album (Applet Mode). The game requires full application memory provided by **Title Override mode** or a properly configured HOME Menu Forwarder.
-
-### Method 2 — Create a HOME Menu Forwarder (Optional)
-
-1. Install or update [Sphaira](https://github.com/NaGaa95/sphaira/releases).
-2. Open Sphaira in Title Override mode.
-3. Highlight `pes18.nro`, open its options menu, and select **Install Forwarder**.
-4. Recommended Forwarder settings:
-
-   | Setting | Recommended Value |
-   | --- | --- |
-   | Display Name | PES 18 Hybrid - NX |
-   | NRO Path | `sdmc:/switch/pes18-nx/pes18.nro` |
-   | CPU Cores | 4 |
-   | Address Space | 39-bit (64-bit) |
-   | Icon | Use the embedded NRO icon |
-
-5. Confirm installation and launch directly from the Nintendo Switch HOME Menu.
 
 ---
 
@@ -137,10 +163,11 @@ Keep `pes18.nro`, `pes18.toml`, `deko3d_glsl.bin`, and `game_root/` in the same 
 
 | Problem | Recommended Action |
 | --- | --- |
-| Game crashes immediately on launch | Make sure you launch via **Title Override mode** (hold `R` on a game), not Album (Applet Mode). |
+| Game crashes on startup or fails to boot | You **must** launch through a Sphaira Forwarder with **CPU Cores = 4 (Advanced)** and **Address Space = 39-bit** (not Album or default 3-core / 36-bit settings). |
 | Cannot open in-game settings | Press and hold **`-` (Minus)** together with **`R3` (Right Stick Click)**. |
-| Language or Turf did not change | Open the **`SETTING`** tab (`L`/`R`), toggle your option, and verify `37/38/39-Pes18VN.cpk`, `ONFIRE06.cpk`, and `TURF-ORIG.cpk` are present in `renut/B13EBABEBABEBABE/4A3007D3/00000001/`. |
-| Forwarder does not boot | Verify the exact path `sdmc:/switch/pes18-nx/pes18.nro` and recreate the Forwarder in Sphaira. |
+| Language, Turf or Crowd did not change | Open the **`SETTING`** tab (`L`/`R`) and toggle your desired option. |
+| FPS drops when `CROWD ENABLE` is on | Press **`-` + `R3`** in-game and change **Handheld AA** from `SMAA` to `FXAA` or `Off`. |
+| Forwarder does not boot | Verify the exact path `sdmc:/switch/pes18-nx/pes18.nro`, ensure **4 (Advanced)** + **39-bit** are selected, and recreate the Forwarder in [Sphaira](https://github.com/ITotalJustice/sphaira). |
 
 ---
 
@@ -164,7 +191,7 @@ You can also support this project by giving the repository a ⭐ **Star** and sh
 
 - **[JohnJames29/PES18-NX](https://github.com/JohnJames29/PES18-NX):** Upstream Nintendo Switch port of PES 2018, engine integration, shader pipeline, and runtime optimizations.
 - **ReXGlue, reNut, XenosRecomp, deko3d, and devkitPro:** Upstream recompilation, graphics translation, and Nintendo Switch homebrew toolchain.
-- **[Sphaira](https://github.com/NaGaa95/sphaira):** Optional HOME Menu Forwarder creation.
+- **[Sphaira](https://github.com/ITotalJustice/sphaira):** Required 4-Core / 39-bit HOME Menu Forwarder creation.
 - **Minh Thien:** Hybrid dual-mode launcher, Language/Turf customization, packaging, and documentation.
 
 ## 🌐 Contact
