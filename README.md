@@ -54,23 +54,26 @@ Use **`L` / `R`** in the launcher to switch to the **`SETTING`** tab and customi
 
 ## ⬇️ Download
 
-Choose one of the following mirrors to download the installation package:
+Choose one of the following mirrors to download the **Full Package (v2 — already includes all v2 updates)**:
 
 | Mirror | Download |
 | --- | --- |
-| Link 1 — Google Drive | [Download from Google Drive](https://shrinkme.click/pC70) |
-| Link 2 — Mega | [Download from Mega](https://shrinkme.click/p2ik50bG) |
-| Link 3 — Akira | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
-| Link 4 — Gofire | [Download from Gofire](https://shrinkme.click/0jMqE) |
-| **Update v2 (`pes18.nro`)** | **[Download Update v2](https://shrinkme.click/uf8v)** |
+| Link 1 — Google Drive (Full v2) | [Download from Google Drive](https://shrinkme.click/pC70) |
+| Link 2 — Mega (Full v2) | [Download from Mega](https://shrinkme.click/p2ik50bG) |
+| Link 3 — Akira (Full v2) | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
+| Link 4 — Gofire (Full v2) | [Download from Gofire](https://shrinkme.click/0jMqE) |
+| **Update v2 Only (for v1 users)** | **[Download Update v2 (`pes18.nro`)](https://shrinkme.click/uf8v)** |
+
+> **Note:** New users who download any of the **Full v2** links above already have Update v2 included. The **Update v2 Only** link is strictly for existing **v1 users** who want to update without re-downloading the full game.
 
 > **Distribution notice:** This project is built on top of [JohnJames29/PES18-NX](https://github.com/JohnJames29/PES18-NX). Please make sure you own a legal copy of Pro Evolution Soccer 2018 for Xbox 360 and follow all upstream license and distribution guidelines.
 
 ---
 
-## 🆕 Update v2 — Changelog & How to Update (`pes18.nro`)
+## 🆕 Update v2 — Changelog & How to Update (For Existing v1 Users Only)
 
-- **Download Update v2:** [https://shrinkme.click/uf8v](https://shrinkme.click/uf8v)
+- **Download Update v2 Only (`pes18.nro` — for v1 users):** [https://shrinkme.click/uf8v](https://shrinkme.click/uf8v)  
+  *(If you downloaded the **Full v2** package from the mirrors above, you can skip this update step.)*
 
 <p align="center">
   <img src="./update.PNG" alt="PES 18 Hybrid - NX Update v2" width="100%">
