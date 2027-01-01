@@ -77,6 +77,8 @@ This lightweight hotfix (`Pes18NX_Hotfix_v1.1_Joycon_Callname_fix Dock_1080.rar`
 4. Keep all your existing saves, `renut/`, `renut-original/`, and your **4-Core / 39-bit Forwarder** untouched.
 5. Launch **PES 2018**, select **`ENGLISH`** in the **`SETTING`** tab if desired, and enjoy accurate 2026–2027 English player callnames, fixed Joy-Con controls, and crisp 1080p TV output! *(Vietnamese commentary and PES 18 Original mode remain completely unaffected.)*
 
+> **TV 60 FPS Tip (No Overclock):** If you notice slight FPS dips on TV during heavy night rain or with `CROWD ENABLE`, press **`-` + `R3`** in-game and switch **Docked anti-aliasing** to **`Off`**, or set **Docked resolution** to **`1600x900`** (with **`FSR Full`** or **`MAKO`** upscale filter) to stay sharp at a rock-solid **60 FPS**.
+
 ---
 
 ## 🆕 Final Version v1.1 — Universal Joy-Con & External Controller Fix
