@@ -118,53 +118,33 @@ The **Final Version** upgrades the **PES 18 ORIGINAL** edition (alongside all **
 
 ---
 
-## 🆕 Update v3 — Cheat Money ML & Contact Tab (`pes18.nro`)
-
-- **Download Update v3 (`pes18.nro` — Cheat Money ML + all v2 features):** [https://shrinkme.click/mjvY2h](https://shrinkme.click/mjvY2h)
+## 🆕 Cheat Money ML & Contact Tab (Included in Final Version)
 
 <p align="center">
-  <img src="./v3.png" alt="PES 18 Hybrid - NX Update v3 Setting Tab (Cheat Money ML)" width="100%">
+  <img src="./v3.png" alt="PES 18 Hybrid - NX Setting Tab (Cheat Money ML)" width="100%">
 </p>
 
-### What's New in v3
-- **Added `CHEAT MONEY ML: OFF / ON` in the `SETTING` tab:** Automatically boosts Master League Transfer Budget & Salary Budget (**800M USD `$`** / **~560M GBP `£`** depending on your in-game currency) for both **PES 18 Original** and **MOD 26-27**.
-- **Added `CONTACT` tab (4th Tab):** Quick-access author info and a scannable **GitHub QR Code** linking directly to this repository for future updates and setup guides.
-- **Includes all v2 improvements:** `CROWD: Disable / Enable`, disabled runtime logs (`log_file_writer = false`, `log_level = "off"`), and 60 FPS PGO + LTO optimization.
+### Features
+- **`CHEAT MONEY ML: OFF / ON` in the `SETTING` tab:** Automatically boosts Master League Transfer Budget & Salary Budget (**800M USD `$`** / **~560M GBP `£`** depending on your in-game currency) for both **PES 18 Original** and **MOD 26-27**.
+- **`CONTACT` tab (4th Tab):** Quick-access author info and a scannable **GitHub QR Code** linking directly to this repository for future updates and setup guides.
 
-### How to Install & Use v3 (Cheat Money ML)
-1. Download **Update v3** from [https://shrinkme.click/mjvY2h](https://shrinkme.click/mjvY2h).
-2. Copy and overwrite **`pes18.nro`** into `sdmc:/switch/pes18-nx/pes18.nro` (keep all saves, `game_root/`, `renut/`, and your existing 4-Core / 39-bit Forwarder).
-3. Launch **PES 2018**, press **`R`** to open the **`SETTING`** tab, highlight **`CHEAT MONEY ML`**, and switch it to **`ON (800M)`**.
-4. Start **PES 18 Original** or **PES18 MOD 26-27**, create a new **Master League** (or use an existing ML save), and **Save** it in-game.
-5. Exit and **relaunch the game** (while **`CHEAT MONEY: ON`** is enabled), then load your Master League save — your Transfer Budget & Salary Budget will automatically be boosted!
+### How to Use Cheat Money ML
+1. Launch **PES 2018**, press **`R`** to open the **`SETTING`** tab, highlight **`CHEAT MONEY ML`**, and switch it to **`ON (800M)`**.
+2. Start **PES 18 Original** or **PES18 MOD 26-27**, create a new **Master League** (or use an existing ML save), and **Save** it in-game.
+3. Exit and **relaunch the game** (while **`CHEAT MONEY: ON`** is enabled), then load your Master League save — your Transfer Budget & Salary Budget will automatically be boosted!
 
 > **Save Safety Note:** When set to `OFF`, no save files are ever touched. When `ON`, only Master League budget bytes in `ML000000xx/data.bin` are updated; your `EDIT00000000` roster and all other saves remain completely untouched.
 
 ---
 
-## 🆕 Update v2 — Changelog & How to Update (For Existing v1 Users Only)
-
-- **Download Update v2 Only (`pes18.nro` — for v1 users):** [https://shrinkme.click/uf8v](https://shrinkme.click/uf8v)  
-  *(If you downloaded the **Full v2** package from the mirrors above, you can skip this update step.)*
+## 🏟️ Crowd Option & 60 FPS Optimization (Included in Final Version)
 
 <p align="center">
-  <img src="./update.PNG" alt="PES 18 Hybrid - NX Update v2" width="100%">
+  <img src="./update.PNG" alt="PES 18 Hybrid - NX Crowd Option" width="100%">
 </p>
 
-### What's New in v2
-- **Added `CROWD: Disable / Enable` option in the `SETTING` tab:** Easily toggle stadium crowds on or off directly from the launcher (**Crowd Disable** for maximum 60 FPS stability, or **Crowd Enable** to show full stadium crowds).
+- **`CROWD: Disable / Enable` option in the `SETTING` tab:** Easily toggle stadium crowds on or off directly from the launcher (**Crowd Disable** for maximum 60 FPS stability, or **Crowd Enable** to show full stadium crowds).
 - **Disabled runtime log file generation (`log_file_writer = false`, `log_level = "off"`):** Stops continuous `deko3d.log` and `renut_*.log` SD card writes during matches for smoother, stutter-free gameplay.
-
-### How to Update from v1 to v2 (Keep All Saves & Game Data)
-1. Download **Update v2** from the link above ([Download Update v2](https://shrinkme.click/uf8v)).
-2. Copy and overwrite **`pes18.nro`** into `sdmc:/switch/pes18-nx/pes18.nro` on your Nintendo Switch microSD card.
-3. Open `sdmc:/switch/pes18-nx/pes18.toml` and make sure these two lines are set to disable runtime logs:
-   ```toml
-   log_file_writer = false
-   log_level = "off"
-   ```
-4. **Do NOT delete** `game_root/`, `renut/`, `renut-original/`, `deko3d_glsl.bin`, or your existing save files.
-5. Launch **PES 2018** from your existing 4-Core / 39-bit HOME Menu Forwarder (no need to recreate the Forwarder).
 
 ### ⚡ Performance Tip (Smoother 60 FPS with `CROWD ENABLE`)
 > **Tip:** If you enable **`CROWD ENABLE`** and want even smoother performance, press **`-` (Minus) + `R3` (Right Stick Click)** in-game and adjust:
