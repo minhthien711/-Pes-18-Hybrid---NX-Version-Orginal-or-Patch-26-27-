@@ -99,13 +99,12 @@ input_switch_pairing_plan = false
 input_handheld_player_one = true
 ```
 
-### 📺 TV (Docked) Sharpness Tip (`-` + `R3`)
-By default, `pes18.toml` prioritizes rock-solid **60 FPS without overclocking** (720p Docked output + FXAA). If you play on a TV and want **razor-sharp 1080p visuals**, press **`-` + `R3`** in-game and adjust:
-- **Docked Display Height:** `720p` → **`1080p`** *(sharpens players, pitch, and HUD immediately)*
-- **Docked Render Resolution:** **`1080p`** *(or `900p` for extra 60 FPS headroom without OC)*
-- **Docked Dynamic Resolution:** **`OFF`**
-- **Docked AA:** `FXAA` → **`SMAA`** *(crisper image without FXAA softness)*
-- **Anisotropic Filtering:** **`4x`** or **`8x`** *(sharper distant pitch & lines)*
+### 📺 TV (Docked) Sharpness & 60 FPS Tips (`-` + `R3`)
+**Hotfix v1.1** comes pre-configured for **sharp Native 1080p TV output** (`1080p` Docked display/render, `Dynamic Resolution = Off`, `SMAA`, `Anisotropy 8x`, and `FSR Full` upscaling) while keeping **Handheld 60 FPS** unchanged for Switch Lite.
+- If you play on a TV **without overclocking** and notice slight FPS dips during heavy night rain or with **`CROWD ENABLE`**, press **`-` + `R3`** in-game and adjust either:
+  - **Docked anti-aliasing:** change `SMAA` → **`Off`** *(stays very sharp at 1080p while reducing GPU load)*, **or**
+  - **Docked resolution:** change `1920x1080` → **`1600x900`** *(paired with `1080p` output + **`FSR Full`** or **`MAKO`** upscale filter, it stays crisp on TV while locking a smooth 60 FPS)*.
+- You can also switch **Upscale filter** between **`FSR Full`**, **`FSR Lite`**, or **`MAKO`** (with adjustable **MAKO sharpness** `0.0–1.0`) directly in the **`-` + `R3`** menu.
 
 ---
 
@@ -249,7 +248,7 @@ Keep `pes18.nro`, `pes18.toml`, `deko3d_glsl.bin`, and `game_root/` in the same 
 | Language, Turf or Crowd did not change | Open the **`SETTING`** tab (`L`/`R`) and toggle your desired option. |
 | FPS drops when `CROWD ENABLE` is on | Press **`-` + `R3`** in-game and change **MSAA** from `2x` to `Off` (`1x`), and **Handheld AA** from `SMAA` to `FXAA` or `Off`. |
 | Attached Joy-Cons not responding (Handheld / ReverseNX / after external controller) | Make sure `pes18.toml` has `input_switch_pairing_plan = false` and `input_handheld_player_one = true` (pre-configured in **Final Version v1.1**). Ensure both Joy-Cons are firmly seated on the rails, or press **`-` + `R3` → Controllers** in-game. |
-| TV (Docked) visuals look softer than expected | Press **`-` + `R3`** in-game and set **Docked Display Height = `1080p`**, **Docked Dynamic Resolution = `OFF`**, **Docked AA = `SMAA`**, and **Anisotropic Filtering = `4x` / `8x`**. |
+| TV (Docked) visuals look softer than expected or drop FPS in rain | Install **Hotfix v1.1** (pre-sets `1080p` TV output, `Anisotropy 8x`, `FSR Full`). In **`-` + `R3`**, set **Docked resolution = `1920x1080`** (or **`1600x900`** for extra 60 FPS headroom without OC), **Docked dynamic resolution = `Off`**, **Docked anti-aliasing = `Off` or `SMAA`**, and **Upscale filter = `FSR Full` or `MAKO`**. |
 | Squads revert to default when using an external controller / 2P | Add `xam_all_users_signed_in = true` to `pes18.toml`, and turn **Live Update = OFF** (`R3`) on the Exhibition Team Select screen. |
 | Forwarder does not boot | Verify the exact path `sdmc:/switch/pes18-nx/pes18.nro`, ensure **4 (Advanced)** + **39-bit** are selected, and recreate the Forwarder in [Sphaira](https://github.com/ITotalJustice/sphaira). |
 
