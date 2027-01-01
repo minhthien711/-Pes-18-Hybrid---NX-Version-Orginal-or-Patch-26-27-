@@ -19,7 +19,7 @@ PES 18 Hybrid - NX is an unofficial customization and packaging project based on
 
 PES 18 Hybrid - NX integrates an interactive **4-Tab Launcher (`HOME` · `SETTING` · `ACTIVE` · `CONTACT`)** directly inside a single `pes18.nro`, allowing you to switch freely between two completely isolated editions with separate saves and data:
 
-1. **PES 18 ORIGINAL** — Clean, unmodified Pro Evolution Soccer 2018 base experience.
+1. **PES 18 ORIGINAL (Final Version)** — Classic Pro Evolution Soccer 2018 upgraded with **Full Licenses, Full DLC, Licensed Kits & Club Emblems, Stadiums, Faces, and Legends Teams**.
 2. **PES18 MOD 26-27** — Updated 2026–2027 season patch with updated squads, kits, transfers, faces, stadiums, and optional Vietnamese / English localization & FC26 / Original turf selection.
 
 <p align="center">
@@ -59,14 +59,36 @@ Choose one of the following mirrors to download the **Full Package (v2 — alrea
 
 | Mirror | Download |
 | --- | --- |
-| Link 1 — Google Drive (v2 Full Version) | [Download from Google Drive](https://shrinkme.click/pC70) |
-| Link 2 — Akira (v2 Full Version) | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
-| Link 3 — Gofire (v2 Full Version) | [Download from Gofire](https://shrinkme.click/0jMqE) |
+| Link 1 — Google Drive (Final Version) | [Download from Google Drive](https://shrinkme.click/pC70) |
+| Link 2 — Akira (Final Version) | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
+
 | **Update v3 — Cheat Money ML +Fix Gamepad 4 Person (`pes18.nro`)** | **[Download Update v3 (`pes18.nro`)](https://shrinkme.click/mjvY2h)** |
 
 > **Note:** New users who download any of the **Full v2** links above already have Update v2 included. To add the **Cheat Money ML + Contact QR Tab** from **v3**, simply download **Update v3** and overwrite `pes18.nro` in `sdmc:/switch/pes18-nx/`.
 
 > **Distribution notice:** This project is built on top of [JohnJames29/PES18-NX](https://github.com/JohnJames29/PES18-NX). Please make sure you own a legal copy of Pro Evolution Soccer 2018 for Xbox 360 and follow all upstream license and distribution guidelines.
+
+---
+
+## 🏆 Final Version — PES 18 Original (Full Licenses + Full DLC + Legends Teams)
+
+The **Final Version** upgrades the **PES 18 ORIGINAL** edition (alongside all **MOD 26-27** v3 features in one complete package) with:
+- **Full Official Licenses:** Complete licensed club emblems, kits, and league branding for the classic PES 2018 season.
+- **Full DLC & Stadiums:** Official Data Pack content, faces, boots, balls, adboards, and expanded stadiums.
+- **Classic & Legends Teams:** Includes legendary squads and iconic players ready to play in **PES 18 ORIGINAL** mode.
+- **Complete Hybrid Experience:** Includes every feature from v2 & v3 (`HOME` · `SETTING` · `ACTIVE` · `CONTACT` 4-Tab Launcher, Language VN/EN, Turf FC26/Original, Crowd Disable/Enable, Cheat Money ML, controller fixes, and 60 FPS PGO + LTO optimization).
+
+<p align="center">
+  <img src="./update%20Original.PNG" alt="PES 18 Original Final Version - Full Licenses and DLC" width="100%">
+</p>
+
+<p align="center">
+  <img src="./update%20Original%202.PNG" alt="PES 18 Original Final Version - Licensed Kits and Emblems" width="100%">
+</p>
+
+<p align="center">
+  <img src="./update%20Original%203.PNG" alt="PES 18 Original Final Version - Legends Teams" width="100%">
+</p>
 
 ---
 
