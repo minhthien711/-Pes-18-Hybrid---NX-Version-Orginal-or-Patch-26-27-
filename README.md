@@ -55,18 +55,48 @@ Use **`L` / `R`** in the launcher to switch to the **`SETTING`** tab and customi
 
 ## ⬇️ Download
 
-Choose one of the following mirrors to download the **Full Package (v2 — already includes all v2 updates)**:
+Choose one of the following mirrors to download the **Full Package (Final Version v1.1 — includes all updates, Full DLC/Legends for Original, and Universal Joy-Con/Controller Fix)**:
 
 | Mirror | Download |
 | --- | --- |
-| Link 1 — Google Drive (Final Version) | [Download from Google Drive](https://shrinkme.click/pC70) |
-| Link 2 — Akira (Final Version) | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
+| Link 1 — Google Drive (Final Version v1.1) | [Download from Google Drive](https://shrinkme.click/pC70) |
+| Link 2 — Akira (Final Version v1.1) | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
 
-| **Update v3 — Cheat Money ML +Fix Gamepad 4 Person (`pes18.nro`)** | **[Download Update v3 (`pes18.nro`)](https://shrinkme.click/mjvY2h)** |
+| **Update v3 — Cheat Money ML + Fix Gamepad (`pes18.nro`)** | **[Download Update v3 (`pes18.nro`)](https://shrinkme.click/mjvY2h)** |
 
-> **Note:** New users who download any of the **Full v2** links above already have Update v2 included. To add the **Cheat Money ML + Contact QR Tab** from **v3**, simply download **Update v3** and overwrite `pes18.nro` in `sdmc:/switch/pes18-nx/`.
+> **Note:** New users who download either of the **Final Version v1.1** links above already have **every update** included (Full Licenses + Full DLC + Legends for Original, v2 Crowd toggle, v3 Cheat Money ML + Contact QR Tab, and v1.1 Universal Joy-Con & External Controller Fix).
 
 > **Distribution notice:** This project is built on top of [JohnJames29/PES18-NX](https://github.com/JohnJames29/PES18-NX). Please make sure you own a legal copy of Pro Evolution Soccer 2018 for Xbox 360 and follow all upstream license and distribution guidelines.
+
+---
+
+## 🆕 Final Version v1.1 — Universal Joy-Con & External Controller Fix
+
+**Final Version v1.1** resolves all **Joy-Con** and **external controller** switching issues across Switch V1/V2, OLED, and Switch Lite — with zero FPS impact:
+
+### What's Fixed in v1.1
+- **Attached Joy-Cons Always Work in Handheld Mode:** Fixed an issue where attaching Joy-Cons to the console rails (including when using **ReverseNX Docked mode** or third-party rail controllers) caused the attached Joy-Cons not to respond.
+- **Seamless Switching (External Controller / TV ↔ Handheld Joy-Cons):** When switching from an external controller or Docked TV back to attached Joy-Cons, the console's Joy-Cons automatically reclaim **Player 1** without needing to close and restart the game.
+- **Docked / Tabletop Wireless Support (Up to 8 Players):** When Joy-Cons are detached or the Switch is docked, wireless controllers `No1–No8` automatically map to **Player 1–8**.
+- **Preserve 26-27 Rosters with Multiple Controllers:** All controller slots share signed-in profiles so connecting an external controller or playing 2-Player mode never resets `EDIT00000000` squads.
+- **In-Game Controller Pairing:** Press **`-` (Minus) + `R3`** anytime and select **Controllers** to open the Switch Controller Applet safely without accidental button combos during matches.
+
+### `pes18.toml` Universal Controller Settings (Pre-Configured in v1.1)
+If you are updating manually from an earlier Final Version without redownloading, simply add these 3 lines to the bottom of `sdmc:/switch/pes18-nx/pes18.toml`:
+```toml
+# Universal Fix: Joy-Con / External Controller / ReverseNX / Docked <-> Handheld
+xam_all_users_signed_in = true
+input_switch_pairing_plan = false
+input_handheld_player_one = true
+```
+
+### 📺 TV (Docked) Sharpness Tip (`-` + `R3`)
+By default, `pes18.toml` prioritizes rock-solid **60 FPS without overclocking** (720p Docked output + FXAA). If you play on a TV and want **razor-sharp 1080p visuals**, press **`-` + `R3`** in-game and adjust:
+- **Docked Display Height:** `720p` → **`1080p`** *(sharpens players, pitch, and HUD immediately)*
+- **Docked Render Resolution:** **`1080p`** *(or `900p` for extra 60 FPS headroom without OC)*
+- **Docked Dynamic Resolution:** **`OFF`**
+- **Docked AA:** `FXAA` → **`SMAA`** *(crisper image without FXAA softness)*
+- **Anisotropic Filtering:** **`4x`** or **`8x`** *(sharper distant pitch & lines)*
 
 ---
 
@@ -229,7 +259,8 @@ Keep `pes18.nro`, `pes18.toml`, `deko3d_glsl.bin`, and `game_root/` in the same 
 | Cannot open in-game settings | Press and hold **`-` (Minus)** together with **`R3` (Right Stick Click)**. |
 | Language, Turf or Crowd did not change | Open the **`SETTING`** tab (`L`/`R`) and toggle your desired option. |
 | FPS drops when `CROWD ENABLE` is on | Press **`-` + `R3`** in-game and change **MSAA** from `2x` to `Off` (`1x`), and **Handheld AA** from `SMAA` to `FXAA` or `Off`. |
-| Attached Joy-Cons not responding after using an external controller | Press the **Power button** (Sleep Mode) for 1 second and wake the Switch up (or press the Sync button on the external controller) — no need to close the game! |
+| Attached Joy-Cons not responding (Handheld / ReverseNX / after external controller) | Make sure `pes18.toml` has `input_switch_pairing_plan = false` and `input_handheld_player_one = true` (pre-configured in **Final Version v1.1**). Ensure both Joy-Cons are firmly seated on the rails, or press **`-` + `R3` → Controllers** in-game. |
+| TV (Docked) visuals look softer than expected | Press **`-` + `R3`** in-game and set **Docked Display Height = `1080p`**, **Docked Dynamic Resolution = `OFF`**, **Docked AA = `SMAA`**, and **Anisotropic Filtering = `4x` / `8x`**. |
 | Squads revert to default when using an external controller / 2P | Add `xam_all_users_signed_in = true` to `pes18.toml`, and turn **Live Update = OFF** (`R3`) on the Exhibition Team Select screen. |
 | Forwarder does not boot | Verify the exact path `sdmc:/switch/pes18-nx/pes18.nro`, ensure **4 (Advanced)** + **39-bit** are selected, and recreate the Forwarder in [Sphaira](https://github.com/ITotalJustice/sphaira). |
 
