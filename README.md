@@ -55,18 +55,12 @@ Use **`L` / `R`** in the launcher to switch to the **`SETTING`** tab and customi
 
 ## ⬇️ Download
 
-Choose one of the following mirrors to download the **Full Package (Final Version v1.1 — includes all updates, Full DLC/Legends for Original, and Universal Joy-Con/Controller Fix)**:
+**Final Version v1.1 (Universal Joy-Con & External Controller Fix, Full Licenses + Full DLC + Legends Teams)**
 
 | Mirror | Download |
 | --- | --- |
 | Link 1 — Google Drive (Final Version v1.1) | [Download from Google Drive](https://shrinkme.click/pC70) |
 | Link 2 — Akira (Final Version v1.1) | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
-
-| **Update v3 — Cheat Money ML + Fix Gamepad (`pes18.nro`)** | **[Download Update v3 (`pes18.nro`)](https://shrinkme.click/mjvY2h)** |
-
-> **Note:** New users who download either of the **Final Version v1.1** links above already have **every update** included (Full Licenses + Full DLC + Legends for Original, v2 Crowd toggle, v3 Cheat Money ML + Contact QR Tab, and v1.1 Universal Joy-Con & External Controller Fix).
-
-> **Distribution notice:** This project is built on top of [JohnJames29/PES18-NX](https://github.com/JohnJames29/PES18-NX). Please make sure you own a legal copy of Pro Evolution Soccer 2018 for Xbox 360 and follow all upstream license and distribution guidelines.
 
 ---
 
