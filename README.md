@@ -13,6 +13,8 @@ PES 18 Hybrid - NX is an unofficial customization and packaging project based on
 - **Platform:** Nintendo Switch / Nintendo Switch Lite with Atmosphère custom firmware
 - **Installation Path:** `sdmc:/switch/pes18-nx/`
 
+> **Hardware Testing Note:** I only own a **Nintendo Switch Lite**, and this build has been tested and runs perfectly on my Switch Lite. I have **not personally tested** it on **Nintendo Switch V1, V2, or OLED**, so I cannot guarantee whether device-specific bugs (such as docked output or detachable Joy-Con rail behavior) may occur on those models. Feedback and bug reports from V1/V2/OLED users are always welcome!
+
 ---
 
 ## 🔀 Hybrid Edition — 2 Modes in One Single NRO
