@@ -61,7 +61,7 @@ Use **`L` / `R`** in the launcher to switch to the **`SETTING`** tab and customi
 
 | Mirror | Download |
 | --- | --- |
-| Link 1 — Google Drive (Final Version v2) | [Download from Google Drive](https://shrinkme.click/pC70) |
+| Link 1 — Google Drive (Final Version v2) | [Download from Google Drive](https://ouo.io/LxCBeaL) |
 | Link 2 — Akira (Final Version v2) | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
 
 
