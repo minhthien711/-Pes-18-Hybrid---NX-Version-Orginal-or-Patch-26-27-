@@ -64,17 +64,7 @@ Use **`L` / `R`** in the launcher to switch to the **`SETTING`** tab and customi
 | Link 1 — Google Drive (Final Version v2) | [Download from Google Drive](https://shrinkme.click/pC70) |
 | Link 2 — Akira (Final Version v2) | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
 
-### 🔊 How to Install Hotfix v1.1 (Fix English Callnames 26-27, Joy-Con & Sharp 1080p Docked TV)
-This lightweight hotfix (`Pes18NX_Hotfix_v1.1_Joycon_Callname_fix Dock_1080.rar`) combines **3 key upgrades** in one small package without needing to redownload the full 20 GB archive:
-- **Accurate 2026–2027 English Player Callnames:** Updated `dt40_all.cpk` & `dt41_eng_all.cpk` for **MOD 26-27** in English commentary mode.
-- **Universal Joy-Con & External Controller Fix:** Latest `pes18.nro` + `pes18.toml` fixing attached Joy-Cons (Handheld / ReverseNX) and seamless TV ↔ Handheld controller switching.
-- **Sharp Native 1080p Docked TV Output:** Pre-configured `pes18.toml` with `1080p` Docked display output, `Dynamic Resolution = OFF`, `SMAA`, `Anisotropy 8x`, and `FSR Full` upscaling for crisp TV visuals *(while keeping Handheld 60 FPS unchanged for Switch Lite)*.
 
-1. Download **Hotfix v1.1** from [https://shrinkme.click/rgJT4ANf](https://shrinkme.click/rgJT4ANf) and extract it on your PC.
-2. Copy the extracted **`switch`** folder to the **root of your Nintendo Switch microSD card** (`sdmc:/switch/pes18-nx/`) and choose **Merge / Replace** when prompted (do **not** create a nested `switch/switch/` folder).
-3. Delete `sdmc:/switch/pes18-nx/cache/vfs_index_game_root.bin` (if present) so the game cleanly refreshes the updated callname files on next launch.
-4. Keep all your existing saves, `renut/`, `renut-original/`, and your **4-Core / 39-bit Forwarder** untouched.
-5. Launch **PES 2018**, select **`ENGLISH`** in the **`SETTING`** tab if desired, and enjoy accurate 2026–2027 English player callnames, fixed Joy-Con controls, and crisp 1080p TV output! *(Vietnamese commentary and PES 18 Original mode remain completely unaffected.)*
 
 > **TV 60 FPS Tip (No Overclock):** If you notice slight FPS dips on TV during heavy night rain or with `CROWD ENABLE`, press **`-` + `R3`** in-game and switch **Docked anti-aliasing** to **`Off`**, or set **Docked resolution** to **`1600x900`** (with **`FSR Full`** or **`MAKO`** upscale filter) to stay sharp at a rock-solid **60 FPS**.
 
