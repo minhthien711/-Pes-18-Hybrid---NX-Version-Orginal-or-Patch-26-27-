@@ -61,8 +61,8 @@ Use **`L` / `R`** in the launcher to switch to the **`SETTING`** tab and customi
 
 | Mirror | Download |
 | --- | --- |
-| Link 1 — Google Drive (Final Version v1.1) | [Download from Google Drive](https://shrinkme.click/pC70) |
-| Link 2 — Akira (Final Version v1.1) | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
+| Link 1 — Google Drive (Final Version v2) | [Download from Google Drive](https://shrinkme.click/pC70) |
+| Link 2 — Akira (Final Version v2) | [Download from Akira](https://shrinkme.click/5nvHX6JR) |
 
 ### 🔊 How to Install Hotfix v1.1 (Fix English Callnames 26-27, Joy-Con & Sharp 1080p Docked TV)
 This lightweight hotfix (`Pes18NX_Hotfix_v1.1_Joycon_Callname_fix Dock_1080.rar`) combines **3 key upgrades** in one small package without needing to redownload the full 20 GB archive:
