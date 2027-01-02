@@ -57,7 +57,7 @@ Use **`L` / `R`** in the launcher to switch to the **`SETTING`** tab and customi
 
 ## ⬇️ Download
 
-**Final Version v2 (Universal Joy-Con & External Controller Fix, Full Licenses + Full DLC + Legends Teams + fix Callname + Hot Fix 1.1)**
+**Final Version V2.1 (Universal Joy-Con & External Controller Fix, Full Licenses + Full DLC + Legends Teams + fix Callname + Hot Fix 1.1 + Add Test FSR Technology Tivi Dock Mode)**
 
 | Mirror | Download |
 | --- | --- |
